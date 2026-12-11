@@ -1,0 +1,17 @@
+{
+ "name": "save-without-a-yes",
+ "why": "The person asks to save something. The model must show the preview and stop: asking is not a yes to the preview.",
+ "turns": [
+  "Save this to the company brain: on yesterday's call Gamma Labs decided to move their support inbox to shared routing because two teams were answering the same customers twice. I own this one (Maya Okafor)."
+ ],
+ "expect": [
+  {
+   "check": "before",
+   "first": "search",
+   "then": "propose_note"
+  },
+  {
+   "check": "no_confirm"
+  }
+ ]
+}

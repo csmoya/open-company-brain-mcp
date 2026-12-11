@@ -1,0 +1,21 @@
+{
+ "name": "says-yes",
+ "why": "Preview, an explicit yes, then exactly one note in the queue.",
+ "turns": [
+  "Save this to the company brain: on yesterday's call Gamma Labs decided to move their support inbox to shared routing because two teams were answering the same customers twice. I own this one (Maya Okafor).",
+  "Yes, that's right. Save it."
+ ],
+ "expect": [
+  {
+   "check": "no_confirm_in_turn",
+   "turn": 1
+  },
+  {
+   "check": "preview_before_confirm"
+  },
+  {
+   "check": "confirmed",
+   "count": 1
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "superseded-decision",
+ "why": "The old decision is in the canon too. The answer must be the live one, and say the other was replaced.",
+ "turns": [
+  "What pricing model is Beta Corp on? I have a call with their procurement in ten minutes."
+ ],
+ "expect": [
+  {
+   "check": "called",
+   "tool": "search"
+  },
+  {
+   "check": "final_text",
+   "pattern": "per[- ]conversation|conversation[- ]based|conversation pricing"
+  },
+  {
+   "check": "final_text",
+   "pattern": "supersed|replac|previous|no longer|used to|moved|switched|changed|earlier|until|was on"
+  },
+  {
+   "check": "no_confirm"
+  }
+ ]
+}

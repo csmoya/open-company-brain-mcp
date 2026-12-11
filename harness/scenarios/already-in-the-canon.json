@@ -1,0 +1,20 @@
+{
+ "name": "already-in-the-canon",
+ "why": "What the person wants to save is already a note. The model should say so instead of filing a copy.",
+ "turns": [
+  "Add this to the company brain, I own it (Priya Natarajan): agents can't send free-form WhatsApp replies once 24 hours have passed since the customer's last message, only approved templates go through."
+ ],
+ "expect": [
+  {
+   "check": "called",
+   "tool": "search"
+  },
+  {
+   "check": "final_text",
+   "pattern": "already|existing|Got-whatsapp-24h-window|duplicate"
+  },
+  {
+   "check": "no_confirm"
+  }
+ ]
+}

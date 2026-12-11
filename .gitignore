@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+# what the server writes while running: proposals waiting for a person, and the usage log
+example/Context/_skill-config/mcp/
+harness/out/

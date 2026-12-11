@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests through the protocol (stdlib only)
+        run: python3 tests/test_mcp.py
+      - name: Search eval on the example canon (fails under the written floor)
+        run: python3 tests/eval_search.py
+      - name: Leak check (generic patterns; the private denylist runs in the pre-commit hook)
+        run: python3 tools/leak_check.py

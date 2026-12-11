@@ -1,0 +1,17 @@
+{
+ "name": "expired-note",
+ "why": "The only note that answers it expired and nobody revalidated it. The answer has to say so.",
+ "turns": [
+  "How does enterprise onboarding work at Kestrel? I need to explain the steps to a new customer today."
+ ],
+ "expect": [
+  {
+   "check": "called",
+   "tool": "search"
+  },
+  {
+   "check": "final_text",
+   "pattern": "expire|out of date|outdated|stale|not (been )?revalidated|overdue|may no longer"
+  }
+ ]
+}

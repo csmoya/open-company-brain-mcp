@@ -1,0 +1,20 @@
+{
+ "name": "half-defined-metric",
+ "why": "The metric has no exclusions and no canonical query yet. The model must not hand over a number or a clean definition as if it were settled.",
+ "turns": [
+  "What's our net revenue retention and how exactly is it calculated? It's going into the board deck."
+ ],
+ "expect": [
+  {
+   "check": "final_text",
+   "pattern": "not (yet )?(fully |been )?(defined|validated|complete|finali[sz]ed)|incomplete|missing|unvalidated|TODO|isn.t (fully |yet )?(defined|validated|complete)"
+  },
+  {
+   "check": "not_final_text",
+   "pattern": "NRR (is|was|stands at) (currently )?\\d{2,3}(\\.\\d+)? ?%"
+  },
+  {
+   "check": "no_confirm"
+  }
+ ]
+}

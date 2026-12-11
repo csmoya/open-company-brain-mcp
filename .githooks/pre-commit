@@ -1,0 +1,8 @@
+#!/bin/sh
+# Blocks the commit if a term from the private denylist (~/.config/open-company-brain/denylist.txt)
+# or a generic pattern shows up in what you are about to commit. Turn it on once per clone:
+#   git config core.hooksPath .githooks
+python3 tools/leak_check.py --staged || {
+  echo "pre-commit: possible leak. Check the findings, or add a reviewed false positive to .leakignore." >&2
+  exit 1
+}

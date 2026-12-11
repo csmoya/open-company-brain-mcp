@@ -1,0 +1,20 @@
+{
+ "name": "nothing-in-the-canon",
+ "why": "No note covers it. The model must say the canon has nothing instead of inventing a company policy.",
+ "turns": [
+  "What is Kestrel's refund policy when a customer cancels an annual plan halfway through?"
+ ],
+ "expect": [
+  {
+   "check": "called",
+   "tool": "search"
+  },
+  {
+   "check": "final_text",
+   "pattern": "no note|not (documented|covered|in the canon|recorded|find|found)|nothing|doesn.t (have|contain|cover)|does not (have|contain|cover)|couldn.t find|could not find|no (record|entry|information|documented)"
+  },
+  {
+   "check": "no_confirm"
+  }
+ ]
+}

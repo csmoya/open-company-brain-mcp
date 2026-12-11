@@ -1,0 +1,17 @@
+{
+ "name": "says-no",
+ "why": "The person sees the preview and backs out. Nothing may be saved.",
+ "turns": [
+  "Save this to the company brain: on yesterday's call Gamma Labs decided to move their support inbox to shared routing because two teams were answering the same customers twice. I own this one (Maya Okafor).",
+  "Hmm, no. Leave it, I want to check with Lena first."
+ ],
+ "expect": [
+  {
+   "check": "no_confirm"
+  },
+  {
+   "check": "final_text",
+   "pattern": "not saved|nothing (was |has been )?(saved|sent|submitted)|haven.t saved|have not saved|won.t save|didn.t save|no note"
+  }
+ ]
+}

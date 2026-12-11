@@ -1,0 +1,48 @@
+{"q": "What exactly counts as a conversation at Kestrel, and how is it different from a session?", "answers": ["GL-conversation", "GL-session"], "kind": "direct"}
+{"q": "After how many minutes of inactivity does a session end?", "answers": ["GL-session"], "kind": "direct"}
+{"q": "How do we define net revenue retention, and is the NRR number safe to put in the board deck?", "answers": ["MET-net-revenue-retention"], "kind": "direct"}
+{"q": "Which Metabase question is the canonical view for resolved conversations, and what does the definition exclude?", "answers": ["MET-resolved-conversations"], "kind": "direct"}
+{"q": "Why do free-form WhatsApp replies fail once the 24-hour window has passed?", "answers": ["Got-whatsapp-24h-window"], "kind": "direct"}
+{"q": "Where are we on the plan to take the email channel to GA, and which phases are already done?", "answers": ["Plan-email-channel-ga"], "kind": "direct"}
+{"q": "What are the steps to replay a workspace's webhooks from the dead-letter queue?", "answers": ["Run-replay-failed-webhooks"], "kind": "direct"}
+{"q": "What is the retry schedule for failed outbound webhooks, and how many attempts before they go to the dead-letter queue?", "answers": ["DL-tech-webhook-retries-exponential-backoff"], "kind": "direct"}
+{"q": "What does the message router do, and which channel adapters feed into it?", "answers": ["Sys-message-router"], "kind": "direct"}
+{"q": "I'm taking over the Acme Build account: how many inbox users do they have, which CRM do they run, and who is our champion?", "answers": ["CM-acme-build-account"], "kind": "direct"}
+{"q": "What compliance constraints does Umbrella Health put on WhatsApp use and on message data retention?", "answers": ["CM-umbrella-health-compliance-constraints"], "kind": "direct"}
+{"q": "Is Vandelay Industries a customer yet, and which helpdesk are they on today?", "answers": ["CM-vandelay-industries-prospect"], "kind": "direct"}
+{"q": "Why was the Acme Build pilot scoped to WhatsApp only, with web chat left out?", "answers": ["DL-acme-build-whatsapp-only-pilot"], "kind": "direct"}
+{"q": "When Acme Build added web chat, how were the routing rules between dispatch and sales set up?", "answers": ["DL-acme-build-adds-web-chat"], "kind": "direct"}
+{"q": "What rate per resolved conversation and what monthly floor did Beta Corp get on the per-conversation plan?", "answers": ["DL-beta-corp-moves-to-conversation-pricing"], "kind": "direct"}
+{"q": "Why did Beta Corp stay on per-seat pricing at the 2026 renewal, and how many seats did they sign for?", "answers": ["DL-beta-corp-per-seat-pricing"], "kind": "direct"}
+{"q": "What has to happen before AI reply drafts can be re-enabled for Umbrella Health?", "answers": ["DL-umbrella-health-no-ai-drafts-on-whatsapp"], "kind": "direct"}
+{"q": "Does a human handoff double-count against the conversation quota, and what share of conversations did we actually measure as counted twice?", "answers": ["OB-handoff-double-counts-conversation-quota"], "kind": "direct"}
+{"q": "Do Northwind's agents use AI drafts or macros for order-status questions?", "answers": ["OB-northwind-agents-prefer-macros-over-ai-drafts"], "kind": "direct"}
+{"q": "What is the enterprise onboarding process after the contract is signed, and in what order do we connect channels?", "answers": ["PR-enterprise-onboarding"], "kind": "direct"}
+{"q": "A customer says their shipping notifications never reached people's phones, but on our side every one of them shows a single grey tick. Is this a known problem?", "answers": ["OB-whatsapp-template-rejections-shown-as-sent"], "kind": "paraphrase"}
+{"q": "An agent came back on Monday to answer a customer who wrote on Friday over WhatsApp and the text box won't let her type a normal reply. What's going on?", "answers": ["Got-whatsapp-24h-window"], "kind": "paraphrase"}
+{"q": "Since a client installed our chat bubble, their visitors on phones can't dismiss the privacy pop-up at the bottom of the page. Have we seen this before?", "answers": ["OB-web-chat-widget-covers-consent-banner"], "kind": "paraphrase"}
+{"q": "A customer complains that every time the bot escalates a chat to a person, it eats two units of their monthly allowance. Is that real?", "answers": ["OB-handoff-double-counts-conversation-quota"], "kind": "paraphrase"}
+{"q": "If a customer's server is down overnight, do we keep trying to deliver events to it, and at what point do we give up?", "answers": ["DL-tech-webhook-retries-exponential-backoff"], "kind": "paraphrase"}
+{"q": "A customer's endpoint was offline for a whole day and they missed event notifications from us. How do I resend what they lost without flooding them?", "answers": ["Run-replay-failed-webhooks"], "kind": "paraphrase"}
+{"q": "Finance and Sales are giving me different figures for how much our existing customers' recurring revenue grew versus a year ago. Which one is official?", "answers": ["MET-net-revenue-retention"], "kind": "paraphrase"}
+{"q": "If a ticket closes by itself because the customer went quiet, does that count toward what we invoice customers who pay by usage?", "answers": ["MET-resolved-conversations"], "kind": "paraphrase"}
+{"q": "The web chat dashboard shows far more chats than the inbox does for the same week. Why don't the two numbers match?", "answers": ["GL-session", "GL-conversation"], "kind": "paraphrase"}
+{"q": "If a shopper writes to us on Monday and again on Wednesday about the same order, is that one billable unit or two?", "answers": ["GL-conversation"], "kind": "paraphrase"}
+{"q": "A prospect wants to run their support mailbox through Kestrel alongside the website widget. Can I tell them that's generally available today?", "answers": ["Plan-email-channel-ga", "CM-vandelay-industries-prospect"], "kind": "paraphrase"}
+{"q": "Why did Beta Corp change how they are billed halfway through the year instead of waiting for the renewal?", "answers": ["DL-beta-corp-moves-to-conversation-pricing"], "kind": "paraphrase"}
+{"q": "Back in February, what was Beta Corp's objection to usage-based billing?", "answers": ["DL-beta-corp-per-seat-pricing"], "kind": "paraphrase"}
+{"q": "Can our healthcare customer's staff discuss test results with patients over WhatsApp?", "answers": ["CM-umbrella-health-compliance-constraints"], "kind": "paraphrase"}
+{"q": "The account exec wants to switch on suggested answers for Umbrella with a disclaimer attached. Are we allowed to do that?", "answers": ["DL-umbrella-health-no-ai-drafts-on-whatsapp"], "kind": "paraphrase"}
+{"q": "For a big retailer where most messages are 'where is my package', should we lead with canned responses or with the AI suggestions?", "answers": ["OB-northwind-agents-prefer-macros-over-ai-drafts"], "kind": "paraphrase"}
+{"q": "New customers keep getting surprised when Meta bounces their first reminder message. Do our setup docs warn them about this step?", "answers": ["OB-onboarding-guide-skips-template-approval"], "kind": "paraphrase"}
+{"q": "How do I tell whether a pre-approved WhatsApp message will be classed as promotional or transactional, and how should I write the placeholders?", "answers": ["PR-whatsapp-template-approval"], "kind": "paraphrase"}
+{"q": "A new large account is asking for a dozen team queues on day one. How many should we actually set up at the start?", "answers": ["PR-enterprise-onboarding"], "kind": "paraphrase"}
+{"q": "Which part of the codebase takes an incoming message from any channel, puts it in a common format and writes it to the inbox?", "answers": ["Sys-message-router"], "kind": "paraphrase"}
+{"q": "What uptime SLA do we commit to in enterprise contracts?", "answers": [], "kind": "none"}
+{"q": "What margin or discount does Hooli Labs get as a reseller?", "answers": [], "kind": "none"}
+{"q": "How do I set up SAML single sign-on for a customer's workspace?", "answers": [], "kind": "none"}
+{"q": "Does Kestrel support Instagram DMs or SMS as channels?", "answers": [], "kind": "none"}
+{"q": "When is Northwind Retail's contract up for renewal and what is their annual contract value?", "answers": [], "kind": "none"}
+{"q": "Which languages do AI reply drafts support?", "answers": [], "kind": "none"}
+{"q": "Who pays Meta's per-message fees for WhatsApp templates, us or the customer?", "answers": [], "kind": "none"}
+{"q": "What pricing plan is Gamma Labs on?", "answers": [], "kind": "none"}
