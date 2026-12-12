@@ -5,10 +5,10 @@ trust each one.** It is the server for
 [Open Company Brain](https://github.com/csmoya/open-company-brain): a git repo of Markdown
 notes where every note has an owner, an expiry date and a validation state.
 
-One Python file, standard library only, Python 3.9+. It speaks MCP over stdio.
+One Python file, standard library only, Python 3.10+ (tested on 3.10 and 3.13). It speaks MCP over stdio.
 
 ![tests](https://github.com/csmoya/open-company-brain-mcp/actions/workflows/ci.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B%20·%20stdlib%20only-blue)
+![python](https://img.shields.io/badge/python-3.10%2B%20·%20stdlib%20only-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 ---
