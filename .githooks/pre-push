@@ -1,0 +1,12 @@
+#!/bin/sh
+# What CI used to run, before every push, on this machine (there is no GitHub Actions). Turn it on once per clone:
+#   git config core.hooksPath .githooks
+set -e
+cd "$(git rev-parse --show-toplevel)"
+echo "pre-push: tests through the protocol..." >&2
+python3 tests/test_mcp.py
+echo "pre-push: search eval on the example canon..." >&2
+python3 tests/eval_search.py
+echo "pre-push: leak check..." >&2
+python3 tools/leak_check.py
+echo "pre-push: all green." >&2

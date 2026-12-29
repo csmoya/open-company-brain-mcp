@@ -7,7 +7,6 @@ notes where every note has an owner, an expiry date and a validation state.
 
 One Python file, standard library only, Python 3.10+ (tested on 3.10 and 3.13). It speaks MCP over stdio.
 
-![tests](https://github.com/csmoya/open-company-brain-mcp/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B%20·%20stdlib%20only-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -121,7 +120,7 @@ Two limits, stated plainly:
   then says the canon has nothing (3 of 3). That is a check on the model, not a property
   of the search.
 
-CI fails if any of the four percentages drops under its floor in `tests/eval_search.py`.
+The pre-push hook (`.githooks/pre-push`) fails if any of the four percentages drops under its floor in `tests/eval_search.py`.
 
 ### QA with a real model
 

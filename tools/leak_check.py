@@ -7,10 +7,10 @@ names leak. Grepping by eye does not scale; this does.
 
 Two layers:
   1. Generic patterns, versioned here (emails, credentials, anything you add in
-     OCB_EXTRA_PATTERNS). They also run in CI.
+     OCB_EXTRA_PATTERNS). They also run in the pre-push hook.
   2. A private denylist, one name per line, that is NEVER committed: publishing the list
      would be the leak. It is read from $OCB_DENYLIST or from
-     ~/.config/open-company-brain/denylist.txt. If it does not exist (CI), this layer is
+     ~/.config/open-company-brain/denylist.txt. If it does not exist (another machine), this layer is
      skipped and the script says so.
 
 Whole-word match, ignoring accents and case. `.leakignore` (one path, or `path:term`,

@@ -16,7 +16,7 @@ and the number that matters is how many passes out of how many.
 
 Run:  python3 harness/run.py                 # all scenarios, 3 passes each, sonnet
       python3 harness/run.py -n 5 -s says-no --model opus
-Needs the `claude` CLI, logged in. Costs tokens. Not part of CI.
+Needs the `claude` CLI, logged in. Costs tokens. Not part of the pre-push hook.
 """
 import argparse, concurrent.futures, datetime, glob, json, os, re, shutil, subprocess, sys, tempfile
 
